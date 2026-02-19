@@ -171,6 +171,7 @@ package android.health.connect {
     field public static final String READ_MEDICAL_DATA_VACCINES = "android.permission.health.READ_MEDICAL_DATA_VACCINES";
     field public static final String READ_MEDICAL_DATA_VISITS = "android.permission.health.READ_MEDICAL_DATA_VISITS";
     field public static final String READ_MEDICAL_DATA_VITAL_SIGNS = "android.permission.health.READ_MEDICAL_DATA_VITAL_SIGNS";
+    field public static final String READ_MENSTRUAL_CYCLE_PHASE = "android.permission.health.READ_MENSTRUAL_CYCLE_PHASE";
     field public static final String READ_MENSTRUATION = "android.permission.health.READ_MENSTRUATION";
     field public static final String READ_MINDFULNESS = "android.permission.health.READ_MINDFULNESS";
     field public static final String READ_NUTRITION = "android.permission.health.READ_NUTRITION";
@@ -273,6 +274,7 @@ package android.health.connect {
     field public static final String WRITE_INTERMENSTRUAL_BLEEDING = "android.permission.health.WRITE_INTERMENSTRUAL_BLEEDING";
     field public static final String WRITE_LEAN_BODY_MASS = "android.permission.health.WRITE_LEAN_BODY_MASS";
     field public static final String WRITE_MEDICAL_DATA = "android.permission.health.WRITE_MEDICAL_DATA";
+    field public static final String WRITE_MENSTRUAL_CYCLE_PHASE = "android.permission.health.WRITE_MENSTRUAL_CYCLE_PHASE";
     field public static final String WRITE_MENSTRUATION = "android.permission.health.WRITE_MENSTRUATION";
     field public static final String WRITE_MINDFULNESS = "android.permission.health.WRITE_MINDFULNESS";
     field public static final String WRITE_NUTRITION = "android.permission.health.WRITE_NUTRITION";
@@ -1236,7 +1238,7 @@ package android.health.connect.datatypes {
     field public static final int EXERCISE_SESSION_TYPE_FOOTBALL_AUSTRALIAN = 14; // 0xe
     field public static final int EXERCISE_SESSION_TYPE_FRISBEE_DISC = 15; // 0xf
     field public static final int EXERCISE_SESSION_TYPE_GOLF = 16; // 0x10
-    field public static final int EXERCISE_SESSION_TYPE_GUIDED_BREATHING = 17; // 0x11
+    field @Deprecated public static final int EXERCISE_SESSION_TYPE_GUIDED_BREATHING = 17; // 0x11
     field public static final int EXERCISE_SESSION_TYPE_GYMNASTICS = 18; // 0x12
     field public static final int EXERCISE_SESSION_TYPE_HANDBALL = 19; // 0x13
     field public static final int EXERCISE_SESSION_TYPE_HIGH_INTENSITY_INTERVAL_TRAINING = 20; // 0x14
@@ -1501,6 +1503,24 @@ package android.health.connect.datatypes {
     method @NonNull public android.health.connect.datatypes.MedicalResource.Builder setFhirResource(@NonNull android.health.connect.datatypes.FhirResource);
     method @NonNull public android.health.connect.datatypes.MedicalResource.Builder setFhirVersion(@NonNull android.health.connect.datatypes.FhirVersion);
     method @NonNull public android.health.connect.datatypes.MedicalResource.Builder setType(int);
+  }
+
+  public final class MenstrualCyclePhaseRecord extends android.health.connect.datatypes.IntervalRecord {
+    method @NonNull public java.time.LocalDate getDate();
+    method public int getDayOfCycle();
+    method public int getPhase();
+    method public boolean isDayOfCycleSet();
+    field public static final int PHASE_FOLLICULAR = 1; // 0x1
+    field public static final int PHASE_LUTEAL = 2; // 0x2
+  }
+
+  public static final class MenstrualCyclePhaseRecord.Builder {
+    ctor public MenstrualCyclePhaseRecord.Builder(@NonNull android.health.connect.datatypes.Metadata, @NonNull java.time.LocalDate, int);
+    method @NonNull public android.health.connect.datatypes.MenstrualCyclePhaseRecord build();
+    method @NonNull public android.health.connect.datatypes.MenstrualCyclePhaseRecord.Builder clearDayOfCycle();
+    method @NonNull public android.health.connect.datatypes.MenstrualCyclePhaseRecord.Builder clearStartZoneOffset();
+    method @NonNull public android.health.connect.datatypes.MenstrualCyclePhaseRecord.Builder setDayOfCycle(@IntRange(from=1, to=180) int);
+    method @NonNull public android.health.connect.datatypes.MenstrualCyclePhaseRecord.Builder setStartZoneOffset(@NonNull java.time.ZoneOffset);
   }
 
   public final class MenstruationFlowRecord extends android.health.connect.datatypes.InstantRecord {

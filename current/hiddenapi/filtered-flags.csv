@@ -321,6 +321,7 @@ Landroid/health/connect/HealthPermissionCategory;->HEIGHT:I,sdk,system-api,test-
 Landroid/health/connect/HealthPermissionCategory;->HYDRATION:I,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissionCategory;->INTERMENSTRUAL_BLEEDING:I,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissionCategory;->LEAN_BODY_MASS:I,sdk,system-api,test-api
+Landroid/health/connect/HealthPermissionCategory;->MENSTRUAL_CYCLE_PHASE:I,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissionCategory;->MENSTRUATION:I,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissionCategory;->MINDFULNESS:I,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissionCategory;->NUTRITION:I,sdk,system-api,test-api
@@ -439,6 +440,7 @@ Landroid/health/connect/HealthPermissions;->READ_MEDICAL_DATA_SOCIAL_HISTORY:Lja
 Landroid/health/connect/HealthPermissions;->READ_MEDICAL_DATA_VACCINES:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->READ_MEDICAL_DATA_VISITS:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->READ_MEDICAL_DATA_VITAL_SIGNS:Ljava/lang/String;,public-api,sdk,system-api,test-api
+Landroid/health/connect/HealthPermissions;->READ_MENSTRUAL_CYCLE_PHASE:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->READ_MENSTRUATION:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->READ_MINDFULNESS:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->READ_NUTRITION:Ljava/lang/String;,public-api,sdk,system-api,test-api
@@ -541,6 +543,7 @@ Landroid/health/connect/HealthPermissions;->WRITE_HYDRATION:Ljava/lang/String;,p
 Landroid/health/connect/HealthPermissions;->WRITE_INTERMENSTRUAL_BLEEDING:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_LEAN_BODY_MASS:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_MEDICAL_DATA:Ljava/lang/String;,public-api,sdk,system-api,test-api
+Landroid/health/connect/HealthPermissions;->WRITE_MENSTRUAL_CYCLE_PHASE:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_MENSTRUATION:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_MINDFULNESS:Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_NUTRITION:Ljava/lang/String;,public-api,sdk,system-api,test-api
@@ -1881,8 +1884,20 @@ Landroid/health/connect/datatypes/MedicalResource;->getType()I,public-api,sdk,sy
 Landroid/health/connect/datatypes/MedicalResource;->hashCode()I,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MedicalResource;->toString()Ljava/lang/String;,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MedicalResource;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;-><init>(Landroid/health/connect/datatypes/Metadata;Ljava/time/LocalDate;I)V,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;->build()Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;->clearDayOfCycle()Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;->clearStartZoneOffset()Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;->setDayOfCycle(I)Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;->setStartZoneOffset(Ljava/time/ZoneOffset;)Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord$Builder;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->PHASE_FOLLICULAR:I,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->PHASE_LUTEAL:I,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->getDate()Ljava/time/LocalDate;,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->getDayOfCycle()I,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->getPhase()I,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->hashCode()I,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/health/connect/datatypes/MenstrualCyclePhaseRecord;->isDayOfCycleSet()Z,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MenstruationFlowRecord$Builder;-><init>(Landroid/health/connect/datatypes/Metadata;Ljava/time/Instant;I)V,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MenstruationFlowRecord$Builder;->build()Landroid/health/connect/datatypes/MenstruationFlowRecord;,public-api,sdk,system-api,test-api
 Landroid/health/connect/datatypes/MenstruationFlowRecord$Builder;->clearZoneOffset()Landroid/health/connect/datatypes/MenstruationFlowRecord$Builder;,public-api,sdk,system-api,test-api
@@ -2209,6 +2224,7 @@ Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_HEIGHT:I,sd
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_HYDRATION:I,sdk,system-api,test-api
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_INTERMENSTRUAL_BLEEDING:I,sdk,system-api,test-api
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_LEAN_BODY_MASS:I,sdk,system-api,test-api
+Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_MENSTRUAL_CYCLE_PHASE:I,sdk,system-api,test-api
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_MENSTRUATION_FLOW:I,sdk,system-api,test-api
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_MENSTRUATION_PERIOD:I,sdk,system-api,test-api
 Landroid/health/connect/datatypes/RecordTypeIdentifier;->RECORD_TYPE_MINDFULNESS_SESSION:I,sdk,system-api,test-api
@@ -2791,6 +2807,7 @@ Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda1;->g
 Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda2;->getAsBoolean()Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda3;->getAsBoolean()Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda4;->getAsBoolean()Z,core-platform-api,public-api,sdk,system-api,test-api
+Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda5;->getAsBoolean()Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda0;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda10;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda11;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
@@ -2855,6 +2872,8 @@ Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda64;-
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda65;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda66;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda67;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
+Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda68;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
+Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda69;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda6;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda7;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Lcom/android/healthfitness/flags/CustomFeatureFlags$$ExternalSyntheticLambda8;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
