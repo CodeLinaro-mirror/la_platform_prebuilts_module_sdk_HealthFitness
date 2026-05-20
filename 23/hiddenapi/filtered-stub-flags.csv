@@ -571,7 +571,6 @@ Landroid/health/connect/HealthPermissions;->WRITE_BODY_TEMPERATURE:Ljava/lang/St
 Landroid/health/connect/HealthPermissions;->WRITE_BODY_WATER_MASS:Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_BONE_MASS:Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_CERVICAL_MUCUS:Ljava/lang/String;,public-api,system-api,test-api
-Landroid/health/connect/HealthPermissions;->WRITE_DEVICE_UDI:Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_DISTANCE:Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_ELEVATION_GAINED:Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/HealthPermissions;->WRITE_EXERCISE:Ljava/lang/String;,public-api,system-api,test-api
@@ -1208,7 +1207,6 @@ Landroid/health/connect/changelog/ChangeLogsResponse;->getUpsertedRecords()Ljava
 Landroid/health/connect/changelog/ChangeLogsResponse;->hasMorePages()Z,public-api,system-api,test-api
 Landroid/health/connect/changelog/ChangeLogsResponse;->hashCode()I,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/changelog/ChangeLogsResponse;->writeToParcel(Landroid/os/Parcel;I)V,public-api,system-api,test-api
-Landroid/health/connect/common/PermissionUtils$$ExternalSyntheticLambda0;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/datatypes/ActiveCaloriesBurnedRecord$Builder;-><init>(Landroid/health/connect/datatypes/Metadata;Ljava/time/Instant;Ljava/time/Instant;Landroid/health/connect/datatypes/units/Energy;)V,public-api,system-api,test-api
 Landroid/health/connect/datatypes/ActiveCaloriesBurnedRecord$Builder;->build()Landroid/health/connect/datatypes/ActiveCaloriesBurnedRecord;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/ActiveCaloriesBurnedRecord$Builder;->clearEndZoneOffset()Landroid/health/connect/datatypes/ActiveCaloriesBurnedRecord$Builder;,public-api,system-api,test-api
@@ -1430,7 +1428,6 @@ Landroid/health/connect/datatypes/Device$Builder;->setDisplayName(Ljava/lang/Str
 Landroid/health/connect/datatypes/Device$Builder;->setManufacturer(Ljava/lang/String;)Landroid/health/connect/datatypes/Device$Builder;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device$Builder;->setModel(Ljava/lang/String;)Landroid/health/connect/datatypes/Device$Builder;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device$Builder;->setType(I)Landroid/health/connect/datatypes/Device$Builder;,public-api,system-api,test-api
-Landroid/health/connect/datatypes/Device$Builder;->setUdi(Ljava/lang/String;)Landroid/health/connect/datatypes/Device$Builder;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->DEVICE_TYPE_CHEST_STRAP:I,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->DEVICE_TYPE_CONSUMER_MEDICAL_DEVICE:I,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->DEVICE_TYPE_FITNESS_BAND:I,public-api,system-api,test-api
@@ -1452,7 +1449,6 @@ Landroid/health/connect/datatypes/Device;->getDisplayName()Ljava/lang/String;,pu
 Landroid/health/connect/datatypes/Device;->getManufacturer()Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->getModel()Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->getType()I,public-api,system-api,test-api
-Landroid/health/connect/datatypes/Device;->getUdi()Ljava/lang/String;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Device;->hashCode()I,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/datatypes/DistanceRecord$Builder;-><init>(Landroid/health/connect/datatypes/Metadata;Ljava/time/Instant;Ljava/time/Instant;Landroid/health/connect/datatypes/units/Length;)V,public-api,system-api,test-api
 Landroid/health/connect/datatypes/DistanceRecord$Builder;->build()Landroid/health/connect/datatypes/DistanceRecord;,public-api,system-api,test-api
@@ -2249,9 +2245,6 @@ Landroid/health/connect/datatypes/PowerRecord;->POWER_MIN:Landroid/health/connec
 Landroid/health/connect/datatypes/PowerRecord;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/datatypes/PowerRecord;->getSamples()Ljava/util/List;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/PowerRecord;->hashCode()I,core-platform-api,public-api,system-api,test-api
-Landroid/health/connect/datatypes/Record;->RECORD_TEMPORAL_TYPE_INSTANT:I,public-api,system-api,test-api
-Landroid/health/connect/datatypes/Record;->RECORD_TEMPORAL_TYPE_INTERVAL:I,public-api,system-api,test-api
-Landroid/health/connect/datatypes/Record;->RECORD_TEMPORAL_TYPE_LOCAL_DATE:I,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Record;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Record;->getMetadata()Landroid/health/connect/datatypes/Metadata;,public-api,system-api,test-api
 Landroid/health/connect/datatypes/Record;->getRecordType()I,system-api,test-api
