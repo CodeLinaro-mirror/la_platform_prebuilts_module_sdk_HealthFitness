@@ -687,11 +687,16 @@ Landroid/health/connect/MatchmakingRequest$Builder;->addRecordTypes(Ljava/util/S
 Landroid/health/connect/MatchmakingRequest$Builder;->build()Landroid/health/connect/MatchmakingRequest;,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest$Builder;->setExcludedDataSources(Ljava/util/Set;)Landroid/health/connect/MatchmakingRequest$Builder;,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest$Builder;->setIncludedDataSources(Ljava/util/Set;)Landroid/health/connect/MatchmakingRequest$Builder;,public-api,system-api,test-api
+Landroid/health/connect/MatchmakingRequest$Builder;->setMatchmakingMode(I)Landroid/health/connect/MatchmakingRequest$Builder;,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->CREATOR:Landroid/os/Parcelable$Creator;,public-api,system-api,test-api
+Landroid/health/connect/MatchmakingRequest;->MATCHMAKING_MODE_DISCOVER_READERS:I,system-api,test-api
+Landroid/health/connect/MatchmakingRequest;->MATCHMAKING_MODE_DISCOVER_WRITERS:I,system-api,test-api
+Landroid/health/connect/MatchmakingRequest;->MATCHMAKING_MODE_UNKNOWN:I,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->describeContents()I,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->getExcludedDataSources()Ljava/util/Set;,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->getIncludedDataSources()Ljava/util/Set;,public-api,system-api,test-api
+Landroid/health/connect/MatchmakingRequest;->getMatchmakingMode()I,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->getRecordTypes()Ljava/util/Set;,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->hashCode()I,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/MatchmakingRequest;->toString()Ljava/lang/String;,core-platform-api,public-api,system-api,test-api
@@ -2749,6 +2754,8 @@ Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$External
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda14;->apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda15;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda16;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
+Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda17;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
+Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda18;->apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda1;->get()Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda2;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/internal/datatypes/utils/HealthConnectMappings$$ExternalSyntheticLambda3;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
@@ -2857,9 +2864,9 @@ Landroid/health/connect/migration/RecordMigrationPayload;->writeToParcel(Landroi
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda0;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda1;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda2;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
-Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda3;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
+Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda3;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda4;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
-Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda5;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
+Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda5;->apply(Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda6;->accept(Ljava/lang/Object;Ljava/lang/Object;)V,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda7;->apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
 Landroid/health/connect/ratelimiter/RateLimiter$$ExternalSyntheticLambda8;->apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;,core-platform-api,public-api,system-api,test-api
@@ -2879,4 +2886,3 @@ Landroid/health/connect/restore/StageRemoteDataRequest;->describeContents()I,pub
 Landroid/health/connect/restore/StageRemoteDataRequest;->writeToParcel(Landroid/os/Parcel;I)V,public-api,system-api,test-api
 Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda0;->getAsBoolean()Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda1;->getAsBoolean()Z,core-platform-api,public-api,system-api,test-api
-Lcom/android/healthfitness/flags/AconfigFlagHelper$$ExternalSyntheticLambda2;->getAsBoolean()Z,core-platform-api,public-api,system-api,test-api
