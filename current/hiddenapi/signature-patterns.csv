@@ -304,6 +304,7 @@ android/health/connect/ratelimiter/RateLimiterException
 android/health/connect/restore/BackupFileNamesSet
 android/health/connect/restore/StageRemoteDataException
 android/health/connect/restore/StageRemoteDataRequest
+com/android/healthconnect/flags/Flags
 com/android/healthfitness/beta/Flags
 com/android/healthfitness/flags/AconfigFlagHelper
 com/android/healthfitness/flags/DatabaseVersionSupplier
